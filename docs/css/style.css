@@ -91,7 +91,7 @@ a:hover {
 }
 
 .wrap {
-  width: min(42rem, calc(100% - 2rem));
+  width: min(50.4rem, calc(100% - 2rem));
   margin-inline: auto;
 }
 
@@ -230,7 +230,7 @@ h3 {
 .prose > p,
 .prose > ul,
 .prose > ol {
-  max-width: 40rem;
+  max-width: 48rem;
 }
 
 .lede {
@@ -263,7 +263,7 @@ li + li {
 }
 
 .callout {
-  max-width: 40rem;
+  max-width: 48rem;
   margin: 1.35rem 0 0;
   padding: 0.8rem 1rem;
   border-left: 3px solid var(--accent);
@@ -271,7 +271,7 @@ li + li {
 }
 
 .notice {
-  max-width: 40rem;
+  max-width: 48rem;
   padding: 1rem 1.1rem;
   border: 1px solid var(--notice-line);
   background: var(--notice-bg);
@@ -290,7 +290,7 @@ li + li {
 }
 
 .card {
-  max-width: 40rem;
+  max-width: 48rem;
   margin-top: 1rem;
   padding: 1.1rem 1.15rem 1.15rem;
   border: 1px solid var(--line);
@@ -361,7 +361,7 @@ th {
 }
 
 .citation {
-  max-width: 40rem;
+  max-width: 48rem;
   padding-left: 1rem;
   border-left: 3px solid var(--line);
 }
@@ -385,7 +385,7 @@ figure {
 }
 
 figcaption {
-  max-width: 42rem;
+  max-width: 50.4rem;
   margin-top: 0.65rem;
   color: var(--muted);
   font-size: 0.95rem;
@@ -434,7 +434,7 @@ figcaption {
 }
 
 .site-footer p {
-  max-width: 40rem;
+  max-width: 48rem;
   margin: 0.35rem 0;
   color: var(--muted);
   font-size: 0.95rem;
