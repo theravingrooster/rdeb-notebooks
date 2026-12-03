@@ -1,0 +1,43 @@
+{
+  "projects": [
+    {
+      "id": "gse171405",
+      "title": "GSE171405 — RDEB wounds vs intact skin",
+      "projectPage": "https://theravingrooster.github.io/rdeb-analytics/projects/gse171405.html",
+      "notebooks": [
+        {
+          "number": "01",
+          "title": "Download & load / QC",
+          "description": "Download the public GEO series, load all 18 samples, and check the quality of the expression matrix.",
+          "status": "Done",
+          "date": "2026-11-26",
+          "result": "18 samples (6 wound, 6 intact RDEB, 6 healthy), 47,323 probes.",
+          "colab": "https://colab.research.google.com/drive/1YjXC-6JSev9PHdE4PpJ7u5ApHvgMoKdh",
+          "github": "https://github.com/theravingrooster/rdeb-analytics/blob/main/projects/gse171405/notebooks/01_download_and_load.ipynb"
+        },
+        {
+          "number": "02",
+          "title": "Differential expression",
+          "description": "Find which genes differ between wounds, intact RDEB skin, and healthy skin, using a limma-style model.",
+          "status": "Done",
+          "date": "2026-12-01",
+          "result": "Wound vs intact skin: 824 up / 881 down (FDR < 0.05, |log2FC| ≥ 1). Intact RDEB vs healthy: 0. Matches R limma.",
+          "colab": "https://colab.research.google.com/drive/1UTbYPDf-wmzSIcgMV2Kc3lQtjciASb-A",
+          "github": "https://github.com/theravingrooster/rdeb-analytics/blob/main/projects/gse171405/notebooks/02_differential_expression.ipynb"
+        },
+        {
+          "number": "03",
+          "title": "Pathway enrichment",
+          "description": "Check whether the changed genes cluster in inflammation, JAK-STAT, ECM, and fibrosis pathways.",
+          "status": "Planned"
+        },
+        {
+          "number": "04",
+          "title": "Drug-signature reversal ranking",
+          "description": "Rank compounds whose expression signatures may reverse the wound pattern.",
+          "status": "Planned"
+        }
+      ]
+    }
+  ]
+}
