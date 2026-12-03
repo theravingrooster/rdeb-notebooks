@@ -29,7 +29,11 @@
           "number": "03",
           "title": "Pathway enrichment",
           "description": "Check whether the changed genes cluster in inflammation, JAK-STAT, ECM, and fibrosis pathways.",
-          "status": "Planned"
+          "status": "Done",
+          "date": "2026-12-03",
+          "result": "Wound vs own intact skin: 23 of 50 Hallmark programs significant (FDR < 0.05); top are EMT (NES 2.83), interferon gamma (2.72) and inflammatory response (2.45). Some themes (KEGG JAK-STAT, Reactome IL-1, keratinization) are not significant.",
+          "colab": "https://colab.research.google.com/drive/11LadrNIbx_VGAOOpOC3f5z_AohPUvb61",
+          "github": "https://github.com/theravingrooster/rdeb-analytics/blob/main/projects/gse171405/notebooks/03_pathway_enrichment.ipynb"
         },
         {
           "number": "04",
